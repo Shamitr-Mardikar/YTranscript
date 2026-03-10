@@ -1,0 +1,19 @@
+{
+    "manifest_version": 3,
+    "name": "YTranscript",
+    "version": "1.0",
+    "description": "Summarize Youtube Videos at the Click of a Button!",
+    "permissions": [
+        "activeTab",
+        "storage",
+        "tabs",
+        "downloads"
+    ],
+    "icons": {
+        "128": "LogoYTranscript.png"
+    },
+    "action": {
+        "default_icon": "LogoYTranscript.png",
+        "default_popup": "popup.html"
+    }
+}

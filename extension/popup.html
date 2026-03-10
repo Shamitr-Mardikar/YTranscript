@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>YTranscript</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body class="yt-body">
+    <div class="yt-root">
+      <div class="yt-card">
+        <!-- Header -->
+        <div class="yt-header">
+          <div class="yt-header-left">
+            <div class="yt-logo-badge">
+              <span class="yt-logo-text">YT</span>
+            </div>
+            <div>
+              <h1 class="yt-title">YTranscript</h1>
+              <p class="yt-subtitle">Summarize Videos with one click!</p>
+            </div>
+          </div>
+          <div class="yt-chip">
+            <span class="yt-chip-text">SD</span>
+          </div>
+        </div>
+
+        <!-- Card: Save transcript to -->
+        <div class="yt-section">
+          <div class="yt-section-header">
+            <p class="yt-section-title">Save transcript to</p>
+            <span class="yt-pill">Local</span>
+          </div>
+          <div class="yt-row">
+            <button id="directory-picker" type="button" class="yt-btn-gradient">
+              Choose Folder
+            </button>
+            <input
+              id="directory-path"
+              type="text"
+              class="yt-input"
+              placeholder="No folder selected"
+              readonly
+            />
+          </div>
+        </div>
+
+        <!-- Action row -->
+        <div class="yt-action">
+          <div class="yt-action-header">
+            <span class="yt-label">Current tab</span>
+            <span class="yt-status-pill">YouTube</span>
+          </div>
+          <button id="summarize-button" type="button" class="yt-btn-primary">
+            Summarize Video
+          </button>
+        </div>
+
+        <!-- Usage only -->
+        <div class="yt-usage-row">
+          <span class="yt-usage-text">
+            Free uses left:
+            <span id="usage-count" class="yt-usage-count">3</span>
+          </span>
+          <span class="yt-powered-text">
+            Powered by <span class="yt-powered-strong">Gemini</span>
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
+
